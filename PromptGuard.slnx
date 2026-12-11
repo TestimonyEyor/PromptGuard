@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PromptGuard.Api/PromptGuard.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PromptGuard.Tests/PromptGuard.Tests.csproj" />
+  </Folder>
+</Solution>
